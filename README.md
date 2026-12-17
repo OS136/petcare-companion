@@ -6,7 +6,7 @@ An Expo and React Native project for iOS and Android. See the [specification](./
 
 - **Framework:** React Native + Expo SDK 58 + TypeScript
 - **Navigation:** Expo Router (file-based routing, four-tab navigation)
-- **Icons:** Ionicons from `@expo/vector-icons` (native support across iOS, Android, Web)
+- **Tab icons:** SF Symbols on iOS, Material Symbols on Android, and Ionicons on web
 - **UI:** React Native `StyleSheet`, theme-aware colors
 - **Linting:** Expo Lint (ESLint + TypeScript)
 
